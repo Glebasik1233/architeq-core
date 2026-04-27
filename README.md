@@ -30,5 +30,5 @@ The application is fully containerized. You don't need to install Python depende
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/architeq-core.git](https://github.com/YOUR_USERNAME/architeq-core.git)
+   git clone [https://github.com/Glebasik1223/architeq-core.git](https://github.com/YOUR_USERNAME/architeq-core.git)
    cd architeq-core
